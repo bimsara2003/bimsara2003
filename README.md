@@ -16,13 +16,12 @@ An IT Undergraduate specializing in **Artificial Intelligence** at SLIIT. I'm a 
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | Java, Python, JavaScript, TypeScript |
-| **Backend Frameworks** | Spring Boot, FastAPI, Node.js, Express.js |
-| **Frontend Frameworks** | React.js, Tailwind CSS |
-| **AI & Data Science** | Tensorflow, PyTorch, Hugging Face, LangChain, Advanced RAG |
-| **Cloud & DevOps** | AWS (S3, EC2, IAM), Docker, Git & GitHub, Postman |
-| **Databases** | PostgreSQL, MongoDB, MySQL, Vector Databases (Chroma) |
-
+| **Languages** | Java, Python, JavaScript, TypeScript, C#, SQL, REST API|
+| **Backend Frameworks & API** | Spring Boot , ASP.NET Core, FastAPI, Node.js, Express.js, REST APIs|
+| **Web & Mobile** | React, React Native, Flutter, Tailwind CSS |
+| **AI/ML & LLM** | LangChain, LangGraph, Scikit-learn, RAG, MCP, HuggingFace, Bedrock |
+| **Cloud & DevOps** |Docker, Nginx, Git/GitHub, AWS, Postman, Vercel, Railway |
+| **Databases** | MongoDB, PostgreSQL, MySQL, ChromaDB, Supabase|
 ---
 
 ## 📨 Connect with Me
