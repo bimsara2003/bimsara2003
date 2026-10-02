@@ -25,19 +25,7 @@ An IT Undergraduate specializing in **Artificial Intelligence** at SLIIT. I'm a 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical" alt="Bimsara's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical" alt="Top Langs" />
-</p>
-
----
-
 ## 📨 Connect with Me
 
 - 💼 **LinkedIn:** [https://www.linkedin.com/in/bimsara-wijewantha/](https://www.linkedin.com/in/bimsara-wijewantha/)
-- 📧 **Email:** 
-- 🌐 **Portfolio:** 
-
-"The Psychology of Money reminds us that doing well with money (and code) isn't necessarily about what you know. It's about how you behave." 😉
+- 📧 **Email:** [wijewanthabimsara@gmail.com](wijewanthabimsara@gmail.com)
