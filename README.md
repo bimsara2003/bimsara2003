@@ -28,3 +28,4 @@ An IT Undergraduate specializing in **Artificial Intelligence** at SLIIT. I'm a 
 
 - 💼 **LinkedIn:** [https://www.linkedin.com/in/bimsara-wijewantha/](https://www.linkedin.com/in/bimsara-wijewantha/)
 - 📧 **Email:** [wijewanthabimsara@gmail.com](wijewanthabimsara@gmail.com)
+- 🌐 **Portfolio:** [bimsarawijewantha.com](https://bimsarawijewantha.com/)
